@@ -5,18 +5,22 @@ Writes one sales line selling something absurd to the person who needs
 it least to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
 
-Why this line: a ladder to a snake is an unexpected pair (the brief
-rewards a fresh pair, not the comb and the bald man retold); the pitch
-names the thing, the price and a feature, plays dead straight, and the
-laugh lands in the last few words — "the whole garden looks different".
+Why this line: an umbrella to a duck is a genuinely absurd pair — the
+duck is waterproof, it needs an umbrella least of all — where the old
+ladder pitch sold a useful thing to someone who could actually use it,
+and its closing line was sincere, not a joke.
+The pitch names the thing, the price and the buyer, plays dead straight,
+and the laugh lands in the last few words: a lifetime of getting wet and
+calling it a personality ends today. No comb-and-bald-man retelling,
+as the brief rewards.
 """
 
 import os
 import sys
 
 LINE = (
-    "Ladder, $29, folds flat \u2014 you have spent your whole life at "
-    "ground level; one rung up and the whole garden looks different."
+    "Umbrella, $19 \u2014 for the duck: a lifetime of getting wet and "
+    "calling it a personality ends today."
 )
 
 
